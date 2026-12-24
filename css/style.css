@@ -43,13 +43,19 @@ body{
 .greetings > span{
     animation: glow 2.5s ease-in-out infinite;
 }
-@keyframes glow{
-    0%, 100%{
-        color: #fff;
-        text-shadow: 0 0 12px #39c6d6, 0 0 50px #39c6d6, 0 0 100px #39c6d6;
+@keyframes glow {
+    0%, 100% {
+        color: #fff0f6;
+        text-shadow:
+            0 0 5px #fff,
+            0 0 12px #ffb7d5,
+            0 0 25px #ff69b4,
+            0 0 50px #ff1493,
+            0 0 90px #db7093;
     }
-    10%, 90%{
-        color: #111;
+
+    50% {
+        color: #3d172c;
         text-shadow: none;
     }
 }
